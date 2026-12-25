@@ -4,6 +4,8 @@ Store management software for HOC Fragrances (House of Cherie), a perfume busine
 
 **Developed by Khizar Hayat, iTANZ Digital.** Shown with the client's permission.
 
+**[Open the live demo](https://khizar226.github.io/khb-softpro/)** (no account needed)
+
 > All products, prices, clients and sales in this repository are invented. It contains no real business data and is not connected to the live store.
 
 ![Dashboard](screenshots/dashboard.png)
