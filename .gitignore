@@ -1,0 +1,11 @@
+node_modules/
+.tmp/
+.tools/
+.firebase/
+.firebaserc
+.env*
+*.log
+public/app.js
+*backup*.json
+*.pdf
+*.xlsx

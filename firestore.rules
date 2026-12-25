@@ -1,0 +1,29 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Only these Google accounts can read or change anything.
+    function team() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.firebase.sign_in_provider == 'google.com'
+        && request.auth.token.email in ['owner@example.com', 'admin@example.com'];
+    }
+    match /settings/main { allow read, create, update: if team(); }
+    match /products/{id} { allow read, create, update: if team(); }
+    match /clients/{id}  { allow read, write: if team(); }
+    match /payments/{id} { allow read, write: if team(); }
+    match /expenses/{id} { allow read, write: if team(); }
+    match /moves/{id}    { allow read, create: if team(); }
+    // An invoice's items and amounts can never change after it is created, only its status.
+    match /orders/{id} {
+      allow read, create: if team();
+      allow update: if team() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'history']);
+    }
+    // Invoice counters only ever go up.
+    match /counters/{id} {
+      allow read: if team();
+      allow create: if team() && request.resource.data.n is int && request.resource.data.n > 0;
+      allow update: if team() && request.resource.data.n is int && request.resource.data.n > resource.data.n;
+    }
+  }
+}

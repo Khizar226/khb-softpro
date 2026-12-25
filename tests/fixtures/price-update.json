@@ -1,0 +1,129 @@
+{
+ "type": "hoc-price-update",
+ "replace": true,
+ "oils": [
+  {
+   "brand": "Sample House",
+   "name": "Amber Dusk",
+   "price": 24600
+  },
+  {
+   "brand": "Sample House",
+   "name": "Cedar Rain",
+   "price": 20500
+  },
+  {
+   "brand": "Sample House",
+   "name": "Silver Orchid",
+   "price": 61300
+  },
+  {
+   "brand": "Sample House",
+   "name": "Ocean Slate",
+   "price": 26400
+  },
+  {
+   "brand": "Sample House",
+   "name": "Velvet Oud",
+   "price": 57200
+  },
+  {
+   "brand": "Sample House",
+   "name": "Citrus Grove",
+   "price": 19400
+  },
+  {
+   "brand": "Sample House",
+   "name": "White Fig",
+   "price": 33300
+  },
+  {
+   "brand": "Sample House",
+   "name": "Smoked Vanilla",
+   "price": 25900
+  },
+  {
+   "brand": "Sample House",
+   "name": "Desert Rose",
+   "price": 22700
+  },
+  {
+   "brand": "Sample House",
+   "name": "Black Pepper Oud",
+   "price": 41600
+  },
+  {
+   "brand": "Sample House",
+   "name": "Green Vetiver",
+   "price": 37100
+  },
+  {
+   "brand": "Sample House",
+   "name": "Coastal Linen",
+   "price": 31800
+  }
+ ],
+ "perfumes": [
+  {
+   "name": "Moonlit",
+   "size": 50,
+   "price": 1990
+  },
+  {
+   "name": "Moonlit",
+   "size": 100,
+   "price": 3790
+  },
+  {
+   "name": "Velvet Hour",
+   "size": 50,
+   "price": 2240
+  },
+  {
+   "name": "Saffron Veil",
+   "size": 50,
+   "price": 2090,
+   "was": "Safforn Veil"
+  },
+  {
+   "name": "Quiet Ember",
+   "size": 50,
+   "price": 2190
+  },
+  {
+   "name": "Blue Harbor",
+   "size": 50,
+   "price": 1890
+  },
+  {
+   "name": "Blue Harbor",
+   "size": 100,
+   "price": 3590
+  },
+  {
+   "name": "Rose Letter",
+   "size": 50,
+   "price": 1790
+  },
+  {
+   "name": "Night Courier",
+   "size": 50,
+   "price": 2390
+  },
+  {
+   "name": "Golden Hour",
+   "size": 100,
+   "price": 3990
+  },
+  {
+   "name": "Ivory Musk",
+   "size": 50,
+   "price": 2090
+  },
+  {
+   "name": "Spice Route",
+   "size": 50,
+   "price": 2240
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "khb-softpro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Store management for a fragrance business",
+  "author": "Khizar Hayat, iTANZ Digital",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "esbuild src/app.js --bundle --minify --format=iife --target=es2020 --define:EMU=false --alias:store=./src/db.js --outfile=public/app.js",
+    "demo": "esbuild src/app.js --bundle --minify --format=iife --target=es2020 --define:EMU=false --alias:store=./src/db.demo.js --outfile=docs/app.js && node tests/copy-demo.js",
+    "test": "node tests/run.js",
+    "test:demo": "node tests/demo.test.js"
+  },
+  "dependencies": {
+    "firebase": "^12.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "playwright-core": "^1.50.0"
+  }
+}
